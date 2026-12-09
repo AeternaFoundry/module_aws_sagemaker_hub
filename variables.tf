@@ -56,7 +56,7 @@ EOT
         v.s3_storage_config == null || (v.s3_storage_config.s3_output_path == null || ((can(regex("^(https|s3)://([^/])/?(.*)$", v.s3_storage_config.s3_output_path))) && (length(v.s3_storage_config.s3_output_path) >= 1 && length(v.s3_storage_config.s3_output_path) <= 1024)))
       )
     ])
-    error_message = "all of: must be between 1 and 1024 characters"
+    error_message = "all of: must match ^(https|s3)://([^/])/?(.*)$; must be between 1 and 1024 characters"
   }
 }
 
